@@ -844,6 +844,7 @@
 
                     <div class="space-y-3">
                         <span class="font-bold text-slate-800 block text-xs border-b pb-1">2. Kinerja Penguat 40%</span>
+                        <div class="space-y-3 pl-2">
                         <div>
                             <label class="font-medium text-slate-700 flex items-center justify-start gap-3 mb-1">
                                 <span>2a. Penghargaan 15%</span>
@@ -884,6 +885,7 @@
                                 <option value="20">Sangat Kurang (20)</option>
                             </select>
                         </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -904,7 +906,7 @@
                 <div class="p-5 space-y-4 text-xs">
                     <div class="border-b pb-3">
                         <span class="font-bold text-slate-900 block mb-2">1. Kompetensi 40%</span>
-                        <div class="space-y-3 pl-2 border-l-2 border-slate-100">
+                        <div class="space-y-3 pl-2 ">
                             <div>
                                 <label class="font-medium text-slate-700 mb-1 flex items-center justify-start gap-3">
                                     <span>1a. Penilaian Kompetensi 20%</span>
@@ -919,7 +921,7 @@
                                 <label class="font-medium text-slate-700 mb-1 flex items-center justify-start gap-3">
                                     <span>1b. Pengembangan Kompetensi 10%</span>
                                 </label>
-                                <div class="space-y-3 ml-5 pl-3 border-l-2 border-slate-100">
+                                <div class="space-y-3 ml-5 pl-3 ">
                                     <div>
                                         <label class="font-medium text-slate-700 mb-1 flex items-center justify-start gap-3">
                                             <span>1b.1. Sertifikat Pelatihan</span>
@@ -952,7 +954,7 @@
                                 <label class="font-medium text-slate-700 mb-1 flex items-center justify-start gap-3">
                                     <span>1c. Pengalaman Jabatan 10%</span>
                                 </label>
-                                <div class="space-y-3 ml-5 pl-3 border-l-2 border-slate-100">
+                                <div class="space-y-3 ml-5 pl-3 ">
                                     <div>
                                         <label class="font-medium text-slate-700 mb-1 flex items-center justify-start gap-3">
                                             <span>1c.1. Lama Menduduki Jabatan</span>
@@ -999,13 +1001,16 @@
 
                     <!-- 2. Potensi (25%) - Input total manual -->
                     <div class="border-b pb-3">
-                        <div class="flex justify-between items-center mb-2">
-                            <label class="font-bold text-slate-900 flex items-center gap-1.5">
-                                <span>2. Potensi 25% (Penilaian Potensi 25%)</span>
-                                <button title="Penjelasan Indikator" onclick="showInfo('potensi')" class="text-emerald-500 hover:text-emerald-700 transition-colors info-btn shrink-0"><i class="fa-solid fa-circle-exclamation"></i></button>
-                                <button type="button" title="Putar Video Panduan Riwayat Potensi" onclick="showIndicatorVideo('Riwayat Potensi', 'https://raw.githubusercontent.com/Ihdiyat23/simtalent/refs/heads/main/Riwayat%20Potensi.mp4')" class="text-sky-600 hover:text-sky-800 transition-colors info-btn shrink-0" aria-label="Putar video panduan Riwayat Potensi"><i class="fa-solid fa-video"></i></button>
-                            </label>
-                            <span id="potensiTotalLabel" class="text-xs font-extrabold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">31/40</span>
+                        <div class="flex justify-between items-start mb-2 gap-3">
+                            <div class="min-w-0 flex flex-col">
+                                <label class="font-bold text-slate-900">2. Potensi 25%</label>
+                                <div class="mt-1 flex flex-wrap items-center gap-1.5">
+                                    <span class="font-medium text-slate-700">Penilaian Potensi 25%</span>
+                                    <button title="Penjelasan Indikator" onclick="showInfo('potensi')" class="text-emerald-500 hover:text-emerald-700 transition-colors info-btn shrink-0"><i class="fa-solid fa-circle-exclamation"></i></button>
+                                    <button type="button" title="Putar Video Panduan Riwayat Potensi" onclick="showIndicatorVideo('Riwayat Potensi', 'https://raw.githubusercontent.com/Ihdiyat23/simtalent/refs/heads/main/Riwayat%20Potensi.mp4')" class="text-sky-600 hover:text-sky-800 transition-colors info-btn shrink-0" aria-label="Putar video panduan Riwayat Potensi"><i class="fa-solid fa-video"></i></button>
+                                </div>
+                            </div>
+                            <span id="potensiTotalLabel" class="text-xs font-extrabold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200 shrink-0">31/40</span>
                         </div>
                         <div class="flex items-center justify-between gap-3 border border-slate-200 rounded-lg p-3 bg-white">
                             <div class="min-w-0">
@@ -1023,7 +1028,7 @@
                         <div>
                             <label class="font-bold text-slate-900 mb-2 block">3. Kualifikasi 20%</label>
                             <div class="grid grid-cols-1 gap-3">
-                                <div>
+                                <div class="pl-2 sm:pl-3">
                                     <label class="font-medium text-slate-700 mb-1 flex items-center justify-start gap-3">
                                         <span>3a. Tingkat Pendidikan Formal 10%</span>
                                         <button title="Penjelasan Indikator" onclick="showInfo('pendidikan')" class="text-emerald-500 hover:text-emerald-700 transition-colors info-btn"><i class="fa-solid fa-circle-exclamation"></i></button> <button type="button" title="Putar Video Panduan Riwayat Pendidikan" onclick="showIndicatorVideo('Riwayat Pendidikan', 'https://raw.githubusercontent.com/Ihdiyat23/simtalent/refs/heads/main/Riwayat%20Pendidikan.mp4')" class="text-sky-600 hover:text-sky-800 transition-colors info-btn shrink-0" aria-label="Putar video panduan Riwayat Pendidikan"><i class="fa-solid fa-video"></i></button>
@@ -1036,7 +1041,7 @@
                                         <option value="60">SLTA/Sederajat (60)</option>
                                     </select>
                                 </div>
-                                <div>
+                                <div class="pl-2 sm:pl-3">
                                     <label class="font-medium text-slate-700 mb-1 flex items-center justify-start gap-3">
                                         <span>3b. Kesesuaian Bidang Ilmu 10%</span>
                                         <button title="Penjelasan Indikator" onclick="showInfo('kesesuaian')" class="text-emerald-500 hover:text-emerald-700 transition-colors info-btn"><i class="fa-solid fa-circle-exclamation"></i></button> <button type="button" title="Putar Video Panduan Riwayat Kesesuaian Ilmu" onclick="showIndicatorVideo('Riwayat Kesesuaian Ilmu', 'https://raw.githubusercontent.com/Ihdiyat23/simtalent/refs/heads/main/Riwayat%20Kesesuaian%20Ilmu.mp4')" class="text-sky-600 hover:text-sky-800 transition-colors info-btn shrink-0" aria-label="Putar video panduan Riwayat Kesesuaian Ilmu"><i class="fa-solid fa-video"></i></button>
@@ -1119,7 +1124,7 @@
                 <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-slate-200 print:border-slate-300 print:shadow-none print:h-full print:p-2 flex flex-col print:rounded-lg">
                     <div class="mb-2 sm:mb-4 border-b border-slate-100 pb-1 print:mb-2">
                         <h3 class="font-bold text-slate-900 text-sm flex items-center gap-2 print:text-[10px]">
-                            <i class="fa-solid fa-border-all text-blue-600"></i> Matriks 9 Kotak (Presisi)
+                            <i class="fa-solid fa-border-all text-blue-600"></i> KOTAK MANAJEMEN TALENTA (TALENT MANAGEMENT BOX)
                         </h3>
                     </div>
                     
@@ -1224,7 +1229,7 @@
                 
                 <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center border-b border-slate-200 p-2 sm:p-4">
                     <div class="flex items-center gap-2 mb-1 sm:mb-0">
-                        <span class="bg-sky-500 text-white text-[10px] font-bold px-1.5 py-0.5 rounded">Sumbu Y</span>
+                        <span class="bg-gradient-to-r from-blue-900 to-slate-900 text-white text-[10px] font-bold px-1.5 py-0.5 rounded">Sumbu Y</span>
                         <h3 class="font-semibold text-slate-700 text-xs">KINERJA (Y)</h3>
                     </div>
                     <div class="text-[10px] text-slate-500">
@@ -1248,21 +1253,28 @@
                         </tbody>
                     </table>
                     
-                    <div class="mt-2 bg-slate-50 border border-slate-200 rounded-lg p-2 sm:p-4 flex flex-col sm:flex-row justify-between items-center gap-2">
-                        <div class="flex items-center gap-2">
-                            <span class="text-xs font-semibold text-slate-700">Total Nilai Sumbu Kinerja (Y):</span>
-                            <span id="footerTotalY" class="bg-sky-500 text-white font-bold px-2 py-0.5 rounded text-xs shadow-sm">0.00</span>
+                    <div class="mt-2 bg-slate-50 rounded-lg px-3 py-2 sm:px-4 sm:py-3 flex flex-col gap-2">
+                        <div class="flex flex-wrap items-center justify-between gap-x-5 gap-y-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="text-xs sm:text-sm font-semibold text-slate-600">Total Nilai Sumbu Kinerja (Y):</span>
+                                <span id="footerTotalY" class="bg-amber-500 text-white font-bold px-2.5 py-1 rounded text-xs shadow-sm">0.00</span>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-2 text-xs text-slate-600">
+                                <span class="font-semibold">Klasifikasi:</span>
+                                <span id="klasifikasiY" class="px-3 py-1 rounded font-bold text-slate-900 shadow-sm bg-amber-400">-</span>
+                            </div>
                         </div>
-                        <div class="flex items-center gap-2 text-[10px] text-slate-600">
-                            <span class="font-semibold">Klasifikasi:</span>
-                            <span id="klasifikasiY" class="px-2 py-0.5 rounded font-bold text-white shadow-sm bg-slate-400">-</span>
+                        <div class="flex flex-nowrap items-center gap-x-4 overflow-x-auto whitespace-nowrap text-[10px] font-semibold text-slate-500">
+                            <span class="shrink-0"><i class="fa-solid fa-circle text-emerald-500 mr-1"></i> ≥80 – 100 (Di Atas Ekspektasi)</span>
+                            <span class="shrink-0"><i class="fa-solid fa-circle text-amber-500 mr-1"></i> ≥60 – &lt;80 (Sesuai Ekspektasi)</span>
+                            <span class="shrink-0"><i class="fa-solid fa-circle text-rose-500 mr-1"></i> &lt;60 (Di Bawah Ekspektasi)</span>
                         </div>
                     </div>
                 </div>
 
                 <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center border-b border-slate-200 border-t-4 sm:border-t-8 border-t-slate-100 p-2 sm:p-4 mt-1 sm:mt-2">
                     <div class="flex items-center gap-2 mb-1 sm:mb-0">
-                        <span class="bg-emerald-500 text-white text-[10px] font-bold px-1.5 py-0.5 rounded">Sumbu X</span>
+                        <span class="bg-gradient-to-r from-emerald-900 to-slate-900 text-white text-[10px] font-bold px-1.5 py-0.5 rounded">Sumbu X</span>
                         <h3 class="font-semibold text-slate-700 text-xs">POTENSIAL (X)</h3>
                     </div>
                     <div class="text-[10px] text-slate-500">
@@ -1286,14 +1298,21 @@
                         </tbody>
                     </table>
 
-                    <div class="mt-2 bg-slate-50 border border-slate-200 rounded-lg p-2 sm:p-4 flex flex-col sm:flex-row justify-between items-center gap-2">
-                        <div class="flex items-center gap-2">
-                            <span class="text-xs font-semibold text-slate-700">Total Nilai Sumbu Potensial (X):</span>
-                            <span id="footerTotalX" class="bg-emerald-500 text-white font-bold px-2 py-0.5 rounded text-xs shadow-sm">0.00</span>
+                    <div class="mt-2 bg-slate-50 rounded-lg px-3 py-2 sm:px-4 sm:py-3 flex flex-col gap-2">
+                        <div class="flex flex-wrap items-center justify-between gap-x-5 gap-y-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="text-xs sm:text-sm font-semibold text-slate-600">Total Nilai Sumbu Potensial (X):</span>
+                                <span id="footerTotalX" class="bg-amber-500 text-white font-bold px-2.5 py-1 rounded text-xs shadow-sm">0.00</span>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-2 text-xs text-slate-600">
+                                <span class="font-semibold">Klasifikasi:</span>
+                                <span id="klasifikasiX" class="px-3 py-1 rounded font-bold text-slate-900 shadow-sm bg-amber-400">-</span>
+                            </div>
                         </div>
-                        <div class="flex items-center gap-2 text-[10px] text-slate-600">
-                            <span class="font-semibold">Klasifikasi:</span>
-                            <span id="klasifikasiX" class="px-2 py-0.5 rounded font-bold text-white shadow-sm bg-slate-400">-</span>
+                        <div class="flex flex-nowrap items-center gap-x-4 overflow-x-auto whitespace-nowrap text-[10px] font-semibold text-slate-500">
+                            <span class="shrink-0"><i class="fa-solid fa-circle text-emerald-500 mr-1"></i> ≥80 (Tinggi)</span>
+                            <span class="shrink-0"><i class="fa-solid fa-circle text-amber-500 mr-1"></i> ≥60 – &lt;80 (Menengah)</span>
+                            <span class="shrink-0"><i class="fa-solid fa-circle text-rose-500 mr-1"></i> &lt;60 (Rendah)</span>
                         </div>
                     </div>
                 </div>
@@ -1325,6 +1344,23 @@
                         </tr>
                     </tbody>
                 </table>
+                <div class="grid grid-cols-1 sm:grid-cols-3 bg-slate-50 print:grid-cols-3 print:bg-slate-50">
+                    <div class="px-3 py-3 sm:py-4 text-center print:px-2 print:py-2">
+                        <div class="text-xs sm:text-sm font-medium text-sky-500 print:text-[7px]">Total Nilai Sumbu Kinerja</div>
+                        <div id="talentaSummaryY" class="mt-1 text-lg sm:text-xl font-semibold text-slate-600 print:text-[10px]">0.00</div>
+                        <div id="talentaSummaryYLabel" class="text-xs sm:text-sm text-slate-500 print:text-[7px]">(Di Bawah Ekspektasi)</div>
+                    </div>
+                    <div class="px-3 py-3 sm:py-4 text-center print:px-2 print:py-2">
+                        <div class="text-xs sm:text-sm font-medium text-emerald-500 print:text-[7px]">Total Nilai Sumbu Potensial</div>
+                        <div id="talentaSummaryX" class="mt-1 text-lg sm:text-xl font-semibold text-slate-600 print:text-[10px]">0.00</div>
+                        <div id="talentaSummaryXLabel" class="text-xs sm:text-sm text-slate-500 print:text-[7px]">(Potensial Rendah)</div>
+                    </div>
+                    <div class="px-3 py-3 sm:py-4 text-center print:px-2 print:py-2">
+                        <div class="hidden">Kategori Talenta</div>
+                        <div id="talentaSummaryBox" class="mt-1 text-lg sm:text-xl font-semibold text-slate-600 print:text-[10px]">Box 1</div>
+                        <div id="talentaSummaryBoxLabel" class="hidden">(Kinerja Perlu Perbaikan)</div>
+                    </div>
+                </div>
             </div>
 
 
@@ -1687,6 +1723,15 @@
             document.getElementById('talentaCalc2').innerText = `= ${halfX} + ${halfY}`;
             document.getElementById('talentaFinalScore').innerText = finalScore;
 
+            // Ringkasan tiga kolom di bawah pemetaan Kotak Manajemen Talenta.
+            document.getElementById('talentaSummaryY').innerText = scoreY;
+            document.getElementById('talentaSummaryYLabel').innerText = `(${classKinerja})`;
+            document.getElementById('talentaSummaryX').innerText = scoreX;
+            document.getElementById('talentaSummaryXLabel').innerText = `(${classPotensi})`;
+            document.getElementById('talentaSummaryBox').innerText = `Box ${boxNumber}`;
+            const kinerjaRingkas = numScoreY >= 80 ? 'Kinerja Sangat Baik' : (numScoreY >= 60 ? 'Kinerja Baik' : 'Kinerja Perlu Perbaikan');
+            document.getElementById('talentaSummaryBoxLabel').innerText = `(${kinerjaRingkas})`;
+
             // Matrix Grid Active Box Styling
             document.querySelectorAll('.matrix-cell').forEach(cell => {
                 cell.classList.remove('grid-box-active');
@@ -1748,7 +1793,9 @@
             `;
 
             document.getElementById('headerTotalY').innerText = scoreY;
-            document.getElementById('footerTotalY').innerText = scoreY;
+            const footerTotalYEl = document.getElementById('footerTotalY');
+            footerTotalYEl.innerText = scoreY;
+            footerTotalYEl.className = `font-bold px-2.5 py-1 rounded text-xs shadow-sm ${getKlasifikasiColor(numScoreY)}`;
             
             const klasifikasiYEl = document.getElementById('klasifikasiY');
             klasifikasiYEl.innerText = classKinerja;
@@ -1809,7 +1856,9 @@
             `;
 
             document.getElementById('headerTotalX').innerText = scoreX;
-            document.getElementById('footerTotalX').innerText = scoreX;
+            const footerTotalXEl = document.getElementById('footerTotalX');
+            footerTotalXEl.innerText = scoreX;
+            footerTotalXEl.className = `font-bold px-2.5 py-1 rounded text-xs shadow-sm ${getKlasifikasiColor(numScoreX)}`;
 
             const klasifikasiXEl = document.getElementById('klasifikasiX');
             klasifikasiXEl.innerText = classPotensi;
